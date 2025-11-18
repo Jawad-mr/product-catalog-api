@@ -67,11 +67,10 @@ GET /products/instock
   Click the "Load All Products" button to view products.
 
 5. GitHub Repository Link
-   [https://github.com/your-username/product-catalog-api](https://github.com/your-username/product-catalog-api)
+   https://github.com/MohammedShahad7/productapi_MohammedShahad
 
 6. Author Information
-   Name: Your Name
+   Name: Muhammad Jawad MR
 
 ---
 
-If you want, I can also make a **fully submission-ready version** where you just copy-paste it into `README.md` with proper spacing and no extra formatting. Do you want me to do that?
