@@ -67,7 +67,7 @@ GET /products/instock
   Click the "Load All Products" button to view products.
 
 5. GitHub Repository Link
-   https://github.com/MohammedShahad7/productapi_MohammedShahad
+   https://github.com/Jawad-mr/product-catalog-api.git
 
 6. Author Information
    Name: Muhammad Jawad MR
